@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Top Image -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="400dp"
+        android:layout_height="240dp"
+        android:src="@drawable/ahmad"
+        android:layout_gravity="center" />
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- One direct child allowed inside ScrollView -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Long Text (2–3 lines) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="16sp"
+                android:text="🌐 Full Stack Developer | ☕ Java Expert | 🤝 Collaborative Communicator
+🎓 Dedicated Computer Science Student at GIFT University, eager to innovate and build impactful solutions.
+📍 Based in Gujranwala, Punjab, passionate about coding, problem-solving, and teamwork.
+💡 Skilled in Android Development, Web Technologies, and Database Management.
+🚀 Always exploring new technologies to grow and contribute to impactful projects." />
+
+            <!-- Second Image -->
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="400dp"
+                android:layout_height="240dp"
+                android:src="@drawable/ahmad"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

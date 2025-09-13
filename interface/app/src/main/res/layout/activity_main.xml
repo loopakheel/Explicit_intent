@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="20dp"
+
+
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/buttonDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="16dp"
+
+        android:background="@android:color/background_dark"
+        android:text="Dark"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/buttonLight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@android:color/white"
+        android:text="Yellow"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
